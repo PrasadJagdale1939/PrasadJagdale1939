@@ -24,20 +24,20 @@
 <text x="84" y="308" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >autosave, role-based access, and 11 automated tests.</text>
 <line x1="84" y1="332" x2="558" y2="332" stroke="#222A3C" stroke-width="1" />
 <text x="84" y="356" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >pipeline</text>
-<rect x="84.5" y="368.5" width="67" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="118.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >MiniLM</text>
-<line x1="156" y1="382" x2="172" y2="382" stroke="#8B80FF" stroke-width="1.25" />
-<path d="M171 378L178 382L171 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="182.5" y="368.5" width="59" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="212.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >ONNX</text>
-<line x1="246" y1="382" x2="262" y2="382" stroke="#8B80FF" stroke-width="1.25" />
-<path d="M261 378L268 382L261 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="272.5" y="368.5" width="93" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="319.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Cosine Sim</text>
-<line x1="370" y1="382" x2="386" y2="382" stroke="#8B80FF" stroke-width="1.25" />
-<path d="M385 378L392 382L385 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="396.5" y="368.5" width="70" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="431.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >FastAPI</text>
+<rect x="84.5" y="368.5" width="62" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="115.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >MiniLM</text>
+<line x1="151" y1="382" x2="167" y2="382" stroke="#8B80FF" stroke-width="1.25" />
+<path d="M166 378L173 382L166 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="177.5" y="368.5" width="49" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="202.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >ONNX</text>
+<line x1="231" y1="382" x2="247" y2="382" stroke="#8B80FF" stroke-width="1.25" />
+<path d="M246 378L253 382L246 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="257.5" y="368.5" width="90" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="302.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Cosine Sim</text>
+<line x1="352" y1="382" x2="368" y2="382" stroke="#8B80FF" stroke-width="1.25" />
+<path d="M367 378L374 382L367 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="378.5" y="368.5" width="69" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="413.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >FastAPI</text>
 <rect x="614.5" y="182.5" width="529" height="231" rx="10" fill="#0F131D" stroke="#222A3C" stroke-width="1" />
 <rect x="614" y="192" width="3" height="56" rx="0" fill="#2DD4F0" />
 <text x="642" y="232" class="sans" font-size="24" font-weight="700" fill="#EEF1F8" letter-spacing="-0.6" >Breast Tumor Classifier</text>
@@ -46,47 +46,47 @@
 <text x="642" y="308" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >achieving 90.4% accuracy and 81.0% recall.</text>
 <line x1="642" y1="332" x2="1116" y2="332" stroke="#222A3C" stroke-width="1" />
 <text x="642" y="356" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >pipeline</text>
-<rect x="642.5" y="368.5" width="101" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="693.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >569 Samples</text>
-<line x1="748" y1="382" x2="764" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
-<path d="M763 378L770 382L763 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="774.5" y="368.5" width="83" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="816.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >5-Fold CV</text>
-<line x1="862" y1="382" x2="878" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
-<path d="M877 378L884 382L877 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="888.5" y="368.5" width="92" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="934.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >GridSearch</text>
-<line x1="985" y1="382" x2="1001" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
-<path d="M1000 378L1007 382L1000 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="1011.5" y="368.5" width="86" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="1054.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >90.4% Acc</text>
+<rect x="642.5" y="368.5" width="97" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="691.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >569 Samples</text>
+<line x1="744" y1="382" x2="760" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
+<path d="M759 378L766 382L759 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="770.5" y="368.5" width="83" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="812.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >5-Fold CV</text>
+<line x1="858" y1="382" x2="874" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
+<path d="M873 378L880 382L873 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="884.5" y="368.5" width="90" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="929.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >GridSearch</text>
+<line x1="979" y1="382" x2="995" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
+<path d="M994 378L1001 382L994 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1005.5" y="368.5" width="83" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="1047.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >90.4% Acc</text>
 <text x="56" y="452" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >engineering highlights</text>
 <line x1="56" y1="466" x2="1144" y2="466" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="504" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >TF-IDF Baseline</text>
 <text x="310" y="504" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >Implemented baseline scoring alongside 11 automated tests.</text>
 <rect x="950.5" y="486.5" width="61" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
 <text x="981.0" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Python</text>
-<rect x="1018.5" y="486.5" width="61" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="1049.0" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Testing</text>
+<rect x="1018.5" y="486.5" width="67" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="1052.0" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Testing</text>
 <line x1="56" y1="528" x2="1144" y2="528" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="566" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >Model Selection</text>
 <text x="310" y="566" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >Compared logistic regression vs. decision tree on 114 test cases.</text>
-<rect x="950.5" y="548.5" width="82" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="991.5" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >scikit-learn</text>
-<rect x="1039.5" y="548.5" width="63" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="1071.0" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >pandas</text>
+<rect x="950.5" y="548.5" width="100" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="1000.5" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >scikit-learn</text>
+<rect x="1057.5" y="548.5" width="61" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="1088.0" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >pandas</text>
 <line x1="56" y1="590" x2="1144" y2="590" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="624" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >academic background</text>
 <line x1="56" y1="638" x2="1144" y2="638" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="676" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >C-DAC Kharghar</text>
 <text x="310" y="676" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >PGCP-AI · Post Graduate Certificate Programme in AI.</text>
-<rect x="950.5" y="658.5" width="108" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="1004.5" y="675.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Aug 2026–Now</text>
+<rect x="950.5" y="658.5" width="100" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="1000.5" y="675.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Aug 2026–Now</text>
 <line x1="56" y1="700" x2="1144" y2="700" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="738" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >SPPU Pune</text>
 <text x="310" y="738" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >B.E. in Computer Engineering · CGPA 7.57 / 10.00.</text>
-<rect x="950.5" y="720.5" width="85" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="993.0" y="737.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >2021–2025</text>
+<rect x="950.5" y="720.5" width="80" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="990.5" y="737.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >2021–2025</text>
 <line x1="56" y1="762" x2="1144" y2="762" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="802" class="mono" font-size="13" font-weight="400" fill="#7A85A0" >More repositories and code at github.com/PrasadJagdale1939</text>
 </svg>
