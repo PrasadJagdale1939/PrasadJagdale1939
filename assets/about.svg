@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="t d">
+<title id="t">About Prasad Jagdale</title>
+<desc id="d">Profile summary: applied ML, NLP embeddings, FastAPI platforms and automated testing.</desc>
+<defs><style>.sans{font-family:Inter,'SF Pro Text','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono','JetBrains Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace;}@media (prefers-reduced-motion:reduce){.pulse{display:none}}</style><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B80FF"/><stop offset="1" stop-color="#2DD4F0"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="519" rx="16" fill="#0A0D14" stroke="#222A3C" stroke-width="1" />
+<path d="M22 31V22H31" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1178 31V22H1169" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 489V498H31" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1178 489V498H1169" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="56" y="92" class="sans" font-size="36" font-weight="700" fill="#EEF1F8" letter-spacing="-1" >Applied ML systems built to be evaluated.</text>
+<text x="56" y="124" class="sans" font-size="16" font-weight="400" fill="#A4ADC3" >NLP embeddings, classical machine learning, FastAPI services and automated testing.</text>
+<rect x="724.5" y="458.5" width="419" height="27" rx="4" fill="none" stroke="#323C55" stroke-width="1" />
+<text x="822.0" y="476" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >anish seth / about</text>
+<line x1="920" y1="459" x2="920" y2="485" stroke="#323C55" stroke-width="1" />
+<text x="980.0" y="476" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >sheet 01 of 08</text>
+<line x1="1040" y1="459" x2="1040" y2="485" stroke="#323C55" stroke-width="1" />
+<text x="1092.0" y="476" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >rev 2026.10</text>
+<text x="56" y="184" class="sans" font-size="17" font-weight="400" fill="#A4ADC3" >Turning machine learning models into reliable</text>
+<text x="56" y="211" class="sans" font-size="17" font-weight="400" fill="#A4ADC3" >applications. I focus on clean data pipelines,</text>
+<text x="56" y="238" class="sans" font-size="17" font-weight="400" fill="#A4ADC3" >reproducible evaluation, fast inference runtimes</text>
+<text x="56" y="265" class="sans" font-size="17" font-weight="400" fill="#A4ADC3" >and role-based backend APIs.</text>
+<line x1="56" y1="316" x2="568" y2="316" stroke="#222A3C" stroke-width="1" />
+<text x="56" y="346" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >current program</text>
+<text x="56" y="380" class="sans" font-size="22" font-weight="650" fill="#EEF1F8" letter-spacing="-0.4" >PGCP-AI @ C-DAC Kharghar</text>
+<text x="56" y="406" class="sans" font-size="14.5" font-weight="400" fill="#A4ADC3" >Post Graduate Certificate Programme in Artificial</text>
+<text x="56" y="428" class="sans" font-size="14.5" font-weight="400" fill="#A4ADC3" >Intelligence (Aug 2026 - Present) · B.E. Comp. Eng.</text>
+<line x1="620" y1="152" x2="620" y2="428" stroke="#222A3C" stroke-width="1" />
+<text x="668" y="170" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >scope</text>
+<line x1="668" y1="184" x2="1144" y2="184" stroke="#222A3C" stroke-width="1" />
+<text x="668" y="215" class="sans" font-size="17" font-weight="650" fill="#EEF1F8" letter-spacing="-0.2" >AI / NLP</text>
+<text x="858" y="215" class="sans" font-size="14.5" font-weight="400" fill="#A4ADC3" >MiniLM embeddings, ONNX, TF-IDF</text>
+<line x1="668" y1="234" x2="1144" y2="234" stroke="#222A3C" stroke-width="1" />
+<text x="668" y="265" class="sans" font-size="17" font-weight="650" fill="#EEF1F8" letter-spacing="-0.2" >Machine learning</text>
+<text x="858" y="265" class="sans" font-size="14.5" font-weight="400" fill="#A4ADC3" >Classification, CV, GridSearchCV</text>
+<line x1="668" y1="284" x2="1144" y2="284" stroke="#222A3C" stroke-width="1" />
+<text x="668" y="315" class="sans" font-size="17" font-weight="650" fill="#EEF1F8" letter-spacing="-0.2" >Backend</text>
+<text x="858" y="315" class="sans" font-size="14.5" font-weight="400" fill="#A4ADC3" >FastAPI, REST APIs, role-based auth</text>
+<line x1="668" y1="334" x2="1144" y2="334" stroke="#222A3C" stroke-width="1" />
+<text x="668" y="366" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >currently building</text>
+<rect x="668" y="384" width="8" height="8" rx="2" fill="none" stroke="#8B80FF" stroke-width="1.5" />
+<text x="688" y="392" class="sans" font-size="15" font-weight="500" fill="#EEF1F8" >Sentence embeddings</text>
+<rect x="908" y="384" width="8" height="8" rx="2" fill="none" stroke="#2DD4F0" stroke-width="1.5" />
+<text x="928" y="392" class="sans" font-size="15" font-weight="500" fill="#EEF1F8" >ML evaluation</text>
+<rect x="668" y="414" width="8" height="8" rx="2" fill="none" stroke="#8B80FF" stroke-width="1.5" />
+<text x="688" y="422" class="sans" font-size="15" font-weight="500" fill="#EEF1F8" >FastAPI platforms</text>
+<rect x="908" y="414" width="8" height="8" rx="2" fill="none" stroke="#2DD4F0" stroke-width="1.5" />
+<text x="928" y="422" class="sans" font-size="15" font-weight="500" fill="#EEF1F8" >Automated testing</text>
+</svg>

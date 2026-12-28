@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="860" viewBox="0 0 1200 860" role="img" aria-labelledby="t d">
+<title id="t">Technology stack</title>
+<desc id="d">Five-layer technology stack from core CS up to AI, ML and web interfaces.</desc>
+<defs><style>.sans{font-family:Inter,'SF Pro Text','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono','JetBrains Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace;}@media (prefers-reduced-motion:reduce){.pulse{display:none}}</style><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B80FF"/><stop offset="1" stop-color="#2DD4F0"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="859" rx="16" fill="#0A0D14" stroke="#222A3C" stroke-width="1" />
+<path d="M22 31V22H31" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1178 31V22H1169" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 829V838H31" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1178 829V838H1169" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="56" y="92" class="sans" font-size="36" font-weight="700" fill="#EEF1F8" letter-spacing="-1" >Tools for building intelligent systems.</text>
+<text x="56" y="124" class="sans" font-size="16" font-weight="400" fill="#A4ADC3" >A five-layer stack, from CS fundamentals up to ML and APIs.</text>
+<rect x="724.5" y="798.5" width="419" height="27" rx="4" fill="none" stroke="#323C55" stroke-width="1" />
+<text x="822.0" y="816" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >anish seth / tech stack</text>
+<line x1="920" y1="799" x2="920" y2="825" stroke="#323C55" stroke-width="1" />
+<text x="980.0" y="816" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >sheet 05 of 08</text>
+<line x1="1040" y1="799" x2="1040" y2="825" stroke="#323C55" stroke-width="1" />
+<text x="1092.0" y="816" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >rev 2026.10</text>
+<line x1="56" y1="156" x2="1144" y2="156" stroke="#323C55" stroke-width="1" />
+<text x="56" y="192" class="mono" font-size="12" font-weight="500" fill="#7A85A0" >L5</text>
+<text x="96" y="194" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >AI, ML and data science</text>
+<text x="96" y="218" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >Models, embeddings and data libraries</text>
+<text x="96" y="237" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >for applied machine learning.</text>
+<rect x="380.5" y="178.5" width="64" height="27" rx="5" fill="#14132B" stroke="#4A4390" stroke-width="1" />
+<text x="412.5" y="196.55" class="sans" font-size="13" font-weight="500" fill="#C9C4FF" text-anchor="middle" >Python</text>
+<rect x="453.5" y="178.5" width="87" height="27" rx="5" fill="#14132B" stroke="#4A4390" stroke-width="1" />
+<text x="497.0" y="196.55" class="sans" font-size="13" font-weight="500" fill="#C9C4FF" text-anchor="middle" >scikit-learn</text>
+<rect x="549.5" y="178.5" width="66" height="27" rx="5" fill="#14132B" stroke="#4A4390" stroke-width="1" />
+<text x="582.5" y="196.55" class="sans" font-size="13" font-weight="500" fill="#C9C4FF" text-anchor="middle" >pandas</text>
+<rect x="624.5" y="178.5" width="66" height="27" rx="5" fill="#14132B" stroke="#4A4390" stroke-width="1" />
+<text x="657.5" y="196.55" class="sans" font-size="13" font-weight="500" fill="#C9C4FF" text-anchor="middle" >NumPy</text>
+<rect x="699.5" y="178.5" width="80" height="27" rx="5" fill="#14132B" stroke="#4A4390" stroke-width="1" />
+<text x="739.5" y="196.55" class="sans" font-size="13" font-weight="500" fill="#C9C4FF" text-anchor="middle" >Matplotlib</text>
+<rect x="788.5" y="178.5" width="65" height="27" rx="5" fill="#14132B" stroke="#4A4390" stroke-width="1" />
+<text x="821.0" y="196.55" class="sans" font-size="13" font-weight="500" fill="#C9C4FF" text-anchor="middle" >MiniLM</text>
+<rect x="862.5" y="178.5" width="116" height="27" rx="5" fill="#14132B" stroke="#4A4390" stroke-width="1" />
+<text x="920.5" y="196.55" class="sans" font-size="13" font-weight="500" fill="#C9C4FF" text-anchor="middle" >ONNX Runtime</text>
+<rect x="380.5" y="214.5" width="65" height="27" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="413.0" y="232.55" class="sans" font-size="13" font-weight="500" fill="#A4ADC3" text-anchor="middle" >TF-IDF</text>
+<rect x="454.5" y="214.5" width="121" height="27" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="515.0" y="232.55" class="sans" font-size="13" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Cosine similarity</text>
+<rect x="584.5" y="214.5" width="110" height="27" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="639.5" y="232.55" class="sans" font-size="13" font-weight="500" fill="#A4ADC3" text-anchor="middle" >GridSearchCV</text>
+<rect x="703.5" y="214.5" width="78" height="27" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="742.5" y="232.55" class="sans" font-size="13" font-weight="500" fill="#A4ADC3" text-anchor="middle" >5-fold CV</text>
+<line x1="56" y1="271" x2="1144" y2="271" stroke="#323C55" stroke-width="1" />
+<text x="56" y="307" class="mono" font-size="12" font-weight="500" fill="#7A85A0" >L4</text>
+<text x="96" y="309" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >Backend and web</text>
+<text x="96" y="333" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >APIs, role-based workflows and frontend</text>
+<text x="96" y="352" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >interfaces.</text>
+<rect x="380.5" y="293.5" width="70" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="415.5" y="311.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >FastAPI</text>
+<rect x="459.5" y="293.5" width="59" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="489.0" y="311.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >HTML</text>
+<rect x="527.5" y="293.5" width="49" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="552.0" y="311.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >CSS</text>
+<rect x="585.5" y="293.5" width="85" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="628.0" y="311.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >JavaScript</text>
+<rect x="380.5" y="329.5" width="90" height="27" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="425.5" y="347.55" class="sans" font-size="13" font-weight="500" fill="#A4ADC3" text-anchor="middle" >REST APIs</text>
+<rect x="479.5" y="329.5" width="138" height="27" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="548.5" y="347.55" class="sans" font-size="13" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Role-based access</text>
+<rect x="626.5" y="329.5" width="78" height="27" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="665.5" y="347.55" class="sans" font-size="13" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Autosave</text>
+<line x1="56" y1="386" x2="1144" y2="386" stroke="#323C55" stroke-width="1" />
+<text x="56" y="422" class="mono" font-size="12" font-weight="500" fill="#7A85A0" >L3</text>
+<text x="96" y="424" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >Languages</text>
+<text x="96" y="448" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >Core programming languages used</text>
+<text x="96" y="467" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >across ML and software.</text>
+<rect x="380.5" y="408.5" width="64" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="412.5" y="426.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >Python</text>
+<rect x="453.5" y="408.5" width="50" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="478.5" y="426.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >Java</text>
+<rect x="512.5" y="408.5" width="85" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="555.0" y="426.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >JavaScript</text>
+<line x1="56" y1="501" x2="1144" y2="501" stroke="#323C55" stroke-width="1" />
+<text x="56" y="537" class="mono" font-size="12" font-weight="500" fill="#7A85A0" >L2</text>
+<text x="96" y="539" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >Developer tooling</text>
+<text x="96" y="563" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >Version control, interactive notebooks</text>
+<text x="96" y="582" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >and automated verification.</text>
+<rect x="380.5" y="523.5" width="39" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="400.0" y="541.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >Git</text>
+<rect x="428.5" y="523.5" width="64" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="460.5" y="541.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >GitHub</text>
+<rect x="501.5" y="523.5" width="129" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="566.0" y="541.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >Jupyter Notebook</text>
+<rect x="639.5" y="523.5" width="132" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="705.5" y="541.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >Automated testing</text>
+<line x1="56" y1="616" x2="1144" y2="616" stroke="#323C55" stroke-width="1" />
+<text x="56" y="652" class="mono" font-size="12" font-weight="500" fill="#7A85A0" >L1</text>
+<text x="96" y="654" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >Core CS and education</text>
+<text x="96" y="678" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >Engineering foundations from B.E.</text>
+<text x="96" y="697" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >Computer Engineering &amp; C-DAC</text>
+<text x="96" y="716" class="sans" font-size="13" font-weight="400" fill="#A4ADC3" >PGCP-AI.</text>
+<rect x="380.5" y="638.5" width="49" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="405.0" y="656.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >DSA</text>
+<rect x="438.5" y="638.5" width="52" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="464.5" y="656.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >OOP</text>
+<rect x="499.5" y="638.5" width="61" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="530.0" y="656.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >DBMS</text>
+<rect x="569.5" y="638.5" width="131" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="635.0" y="656.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >Machine Learning</text>
+<rect x="709.5" y="638.5" width="143" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="781.0" y="656.55" class="sans" font-size="13" font-weight="500" fill="#EEF1F8" text-anchor="middle" >Artificial Intelligence</text>
+<line x1="56" y1="750" x2="1144" y2="750" stroke="#323C55" stroke-width="1" />
+</svg>
