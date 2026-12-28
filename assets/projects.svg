@@ -26,21 +26,21 @@
 <text x="84" y="308" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >Ollama failover, FFmpeg keyframes, Pillow &amp; A4 PDFs.</text>
 <line x1="84" y1="332" x2="558" y2="332" stroke="#222A3C" stroke-width="1" />
 <text x="84" y="356" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >pipeline</text>
-<rect x="84.5" y="368.5" width="73" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="121.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >FFmpeg</text>
-<line x1="162" y1="382" x2="178" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
-<path d="M177 378L184 382L177 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="188.5" y="368.5" width="109" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="243.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Gemini / Groq</text>
-<line x1="302" y1="382" x2="318" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
-<path d="M317 378L324 382L317 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="328.5" y="368.5" width="59" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="358.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Pillow</text>
-<line x1="392" y1="382" x2="408" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
-<path d="M407 378L414 382L407 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="418.5" y="368.5" width="68" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="452.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >A4 PDF</text>
-<g class="pulse"><circle r="6" fill="#2DD4F0" opacity="0.22"><animateMotion dur="3.8s" begin="0.0s" repeatCount="indefinite" path="M84 382H487"/><animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#2DD4F0"><animateMotion dur="3.8s" begin="0.0s" repeatCount="indefinite" path="M84 382H487"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></circle></g>
+<rect x="84.5" y="368.5" width="62" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="115.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >FFmpeg</text>
+<line x1="151" y1="382" x2="167" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
+<path d="M166 378L173 382L166 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="177.5" y="368.5" width="110" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="232.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Gemini / Groq</text>
+<line x1="292" y1="382" x2="308" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
+<path d="M307 378L314 382L307 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="318.5" y="368.5" width="62" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="349.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Pillow</text>
+<line x1="385" y1="382" x2="401" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
+<path d="M400 378L407 382L400 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="411.5" y="368.5" width="62" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="442.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >A4 PDF</text>
+<g class="pulse"><circle r="6" fill="#2DD4F0" opacity="0.22"><animateMotion dur="3.8s" begin="0.0s" repeatCount="indefinite" path="M84 382H474"/><animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#2DD4F0"><animateMotion dur="3.8s" begin="0.0s" repeatCount="indefinite" path="M84 382H474"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></circle></g>
 <rect x="614.5" y="182.5" width="529" height="231" rx="10" fill="#0F131D" stroke="#222A3C" stroke-width="1" />
 <rect x="614" y="192" width="3" height="56" rx="0" fill="#8B80FF" class="glow"/>
 <circle cx="1116" cy="214" r="3.5" fill="#8B80FF" />
@@ -51,48 +51,48 @@
 <text x="642" y="308" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >autosave, role-based access, and 11 automated tests.</text>
 <line x1="642" y1="332" x2="1116" y2="332" stroke="#222A3C" stroke-width="1" />
 <text x="642" y="356" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >pipeline</text>
-<rect x="642.5" y="368.5" width="67" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="676.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >MiniLM</text>
-<line x1="714" y1="382" x2="730" y2="382" stroke="#8B80FF" stroke-width="1.25" />
-<path d="M729 378L736 382L729 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="740.5" y="368.5" width="59" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="770.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >ONNX</text>
-<line x1="804" y1="382" x2="820" y2="382" stroke="#8B80FF" stroke-width="1.25" />
-<path d="M819 378L826 382L819 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="830.5" y="368.5" width="93" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="877.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Cosine Sim</text>
-<line x1="928" y1="382" x2="944" y2="382" stroke="#8B80FF" stroke-width="1.25" />
-<path d="M943 378L950 382L943 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="954.5" y="368.5" width="70" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="989.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >FastAPI</text>
-<g class="pulse"><circle r="6" fill="#8B80FF" opacity="0.22"><animateMotion dur="3.8s" begin="1.2s" repeatCount="indefinite" path="M642 382H1025"/><animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="1.2s" repeatCount="indefinite"/></circle><circle r="3" fill="#8B80FF"><animateMotion dur="3.8s" begin="1.2s" repeatCount="indefinite" path="M642 382H1025"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="1.2s" repeatCount="indefinite"/></circle></g>
+<rect x="642.5" y="368.5" width="62" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="673.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >MiniLM</text>
+<line x1="709" y1="382" x2="725" y2="382" stroke="#8B80FF" stroke-width="1.25" />
+<path d="M724 378L731 382L724 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="735.5" y="368.5" width="49" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="760.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >ONNX</text>
+<line x1="789" y1="382" x2="805" y2="382" stroke="#8B80FF" stroke-width="1.25" />
+<path d="M804 378L811 382L804 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="815.5" y="368.5" width="90" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="860.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Cosine Sim</text>
+<line x1="910" y1="382" x2="926" y2="382" stroke="#8B80FF" stroke-width="1.25" />
+<path d="M925 378L932 382L925 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="936.5" y="368.5" width="69" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="971.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >FastAPI</text>
+<g class="pulse"><circle r="6" fill="#8B80FF" opacity="0.22"><animateMotion dur="3.8s" begin="1.2s" repeatCount="indefinite" path="M642 382H1006"/><animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="1.2s" repeatCount="indefinite"/></circle><circle r="3" fill="#8B80FF"><animateMotion dur="3.8s" begin="1.2s" repeatCount="indefinite" path="M642 382H1006"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="1.2s" repeatCount="indefinite"/></circle></g>
 <text x="56" y="452" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >ai and ml: also built</text>
 <line x1="56" y1="466" x2="1144" y2="466" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="504" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >Breast Tumor Classifier</text>
 <text x="320" y="504" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >569 Wisconsin samples; 5-fold CV &amp; GridSearchCV (90.4% acc).</text>
-<rect x="945.5" y="486.5" width="82" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="986.5" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >scikit-learn</text>
-<rect x="1034.5" y="486.5" width="63" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="1066.0" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >pandas</text>
+<rect x="945.5" y="486.5" width="100" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="995.5" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >scikit-learn</text>
+<rect x="1052.5" y="486.5" width="61" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="1083.0" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >pandas</text>
 <line x1="56" y1="528" x2="1144" y2="528" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="566" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >LectureLens Engine</text>
 <text x="320" y="566" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >1200x675 Pillow diagrams, multi-LLM failover &amp; 46 tests.</text>
 <rect x="945.5" y="548.5" width="61" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
 <text x="976.0" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Python</text>
-<rect x="1013.5" y="548.5" width="56" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="1041.5" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Vercel</text>
+<rect x="1013.5" y="548.5" width="61" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="1044.0" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Vercel</text>
 <line x1="56" y1="590" x2="1144" y2="590" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="624" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >academic background</text>
 <line x1="56" y1="638" x2="1144" y2="638" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="676" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >C-DAC Kharghar</text>
 <text x="320" y="676" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >PGCP-AI · Post Graduate Certificate Programme in AI.</text>
-<rect x="945.5" y="658.5" width="108" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="999.5" y="675.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Aug 2026–Now</text>
+<rect x="945.5" y="658.5" width="100" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="995.5" y="675.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Aug 2026–Now</text>
 <line x1="56" y1="700" x2="1144" y2="700" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="738" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >SPPU Pune</text>
 <text x="320" y="738" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >B.E. in Computer Engineering · CGPA 7.57 / 10.00.</text>
-<rect x="945.5" y="720.5" width="85" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="988.0" y="737.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >2021–2025</text>
+<rect x="945.5" y="720.5" width="80" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="985.5" y="737.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >2021–2025</text>
 <line x1="56" y1="762" x2="1144" y2="762" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="802" class="mono" font-size="13" font-weight="400" fill="#7A85A0" >More repositories and code at github.com/PrasadJagdale1939</text>
 </svg>
