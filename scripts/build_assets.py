@@ -13,6 +13,33 @@ OUT = Path(__file__).resolve().parent.parent / "assets"
 TOTAL = 8
 
 
+def _beacon(s, cx, cy, col=CYA, r0=4, r1=15, dur="2.2s"):
+    """Expanding radar ping ring around a status dot."""
+    s.circle(cx, cy, r0, col)
+    s.add(
+        f'<circle cx="{cx}" cy="{cy}" r="{r0}" fill="none" stroke="{col}" stroke-width="1.5" class="pulse">'
+        f'<animate attributeName="r" values="{r0};{r1}" dur="{dur}" repeatCount="indefinite"/>'
+        f'<animate attributeName="opacity" values="0.75;0" dur="{dur}" repeatCount="indefinite"/>'
+        f'</circle>'
+    )
+
+
+def _packet(s, path_d, col=CYA, dur="5s", begin="0s", r=4):
+    """Glowing signal packet traveling along an SVG path."""
+    s.add(
+        f'<g class="pulse">'
+        f'<circle r="{r*2}" fill="{col}" opacity="0.22">'
+        f'<animateMotion dur="{dur}" begin="{begin}" repeatCount="indefinite" path="{path_d}"/>'
+        f'<animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;.08;.92;1" dur="{dur}" begin="{begin}" repeatCount="indefinite"/>'
+        f'</circle>'
+        f'<circle r="{r}" fill="{col}">'
+        f'<animateMotion dur="{dur}" begin="{begin}" repeatCount="indefinite" path="{path_d}"/>'
+        f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="{dur}" begin="{begin}" repeatCount="indefinite"/>'
+        f'</circle>'
+        f'</g>'
+    )
+
+
 # ═════════════════════════════ header ═══════════════════════════════════
 def header():
     views = os.environ.get("PROFILE_VIEWS") or "—"
@@ -27,25 +54,34 @@ def header():
     for (cx, cy, sx, sy) in ((22, 22, 1, 1), (1178, 22, -1, 1), (22, 568, 1, -1), (1178, 568, -1, -1)):
         s.path(f"M{cx} {cy+sy*9}V{cy}H{cx+sx*9}", stroke=LINE2)
 
-    # status
-    s.circle(60, 62, 4, CYA)
-    s.circle(60, 62, 8, "none", CYA, 1, 'opacity=".35"')
-    s.text(78, 66, "Open to connect", 12.5, 500, MID, mono=True)
+    # subtle animated top scanline
+    s.add(
+        f'<rect x="56" y="1" width="180" height="2" fill="url(#sig)" class="pulse">'
+        f'<animate attributeName="x" values="56;964;56" dur="8s" repeatCount="indefinite"/>'
+        f'<animate attributeName="opacity" values="0.2;0.9;0.2" dur="8s" repeatCount="indefinite"/>'
+        f'</rect>'
+    )
+
+    # live status beacon
+    _beacon(s, 60, 62, CYA, r0=4, r1=15, dur="2.2s")
+    s.text(80, 66, "Open to connect", 12.5, 500, MID, mono=True)
+    s.rect(200, 55, 7, 13, CYA, rx=1, extra='class="blink"')
 
     # identity
     s.text(52, 168, "Prasad Jagdale", 80, 700, HI, ls=-3.0)
     s.text(56, 224, "Engineering intelligent systems.", 28, 500, HI, ls=-.4)
     s.text(56, 258, "PGCP-AI fellow at C-DAC and Computer Engineering graduate", 16.5, 400, MID)
-    s.text(56, 282, "building NLP, machine learning, and FastAPI backend systems.", 16.5, 400, MID)
+    s.text(56, 282, "building multimodal AI, NLP, and FastAPI backend systems.", 16.5, 400, MID)
 
     # system spec panel
     px, py, pw, ph = 716, 48, 428, 238
     s.rect(px + .5, py + .5, pw - 1, ph - 1, INK1, LINE2, rx=10)
     s.text(px + 24, py + 32, "system spec", 11.5, 500, LO, mono=True)
+    s.circle(px + pw - 28, py + 28, 3.5, CYA, extra='class="glow"')
     rows = [("program", "PGCP-AI @ C-DAC Kharghar"),
-            ("focus", "NLP, ML, FastAPI backends"),
+            ("focus", "Multimodal AI, NLP, ML"),
             ("measured by", "Accuracy, recall, test suites"),
-            ("foundation", "Python, Java, scikit-learn")]
+            ("foundation", "Python, Gemini, Groq, FastAPI")]
     for i, (k, v) in enumerate(rows):
         y = py + 46 + i * 46
         s.line(px + 24, y, px + pw - 24, y, LINE)
@@ -62,13 +98,13 @@ def header():
     cy = ny + nh / 2
     xs = [56 + i * (nw + gap) for i in range(5)]
     s.line(xs[0] + nw, cy, xs[-1], cy, LINE2, 1.25)
+    s.line(xs[0] + nw, cy, xs[-1], cy, CYA, 1.25, extra='class="flow" opacity="0.45"')
     for i in range(4):
         x2 = xs[i + 1]
         s.path(f"M{x2-8} {cy-4.5}L{x2-1} {cy}L{x2-8} {cy+4.5}", stroke=LINE2, sw=1.25)
     pth = f"M{xs[0]} {cy}H{xs[-1]+nw}"
-    s.add(f'<g class="pulse"><circle r="4" fill="{CYA}"><animateMotion dur="7s" repeatCount="indefinite" '
-          f'path="{pth}" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>'
-          f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="7s" repeatCount="indefinite"/></circle></g>')
+    _packet(s, pth, CYA, dur="5.5s", begin="0s", r=4)
+    _packet(s, pth, VIO, dur="5.5s", begin="2.75s", r=3.5)
 
     for i, (lab, sub) in enumerate(nodes):
         x = xs[i]
@@ -77,7 +113,7 @@ def header():
         s.text(x + 18, ny + 28, lab, 17, 650, HI, ls=-.2)
         s.text(x + 18, ny + 48, sub, 11.5, 400, LO, mono=True)
         s.circle(x, cy, 3.5, INK0, LINE2, 1.25)
-        s.circle(x + nw, cy, 3.5, INK0, LINE2, 1.25)
+        s.circle(x + nw, cy, 3.5, INK0, CYA if last else LINE2, 1.25)
 
     # metrics
     my = 466
@@ -90,7 +126,11 @@ def header():
         x0 = x + (24 if i else 0)
         s.text(x0, my + 40, lab, 12, 400, LO, mono=True)
         s.text(x0, my + 86, val, 40, 700, HI, ls=-1.2)
-        s.rect(x0, my + 100, 28, 2, VIO if i != 1 else CYA)
+        col = VIO if i != 1 else CYA
+        s.rect(x0, my + 100, 28, 2, col, extra='class="glow"')
+        s.add(f'<rect x="{x0}" y="{my+100}" width="10" height="2" fill="{col}" class="pulse">'
+              f'<animate attributeName="width" values="12;48;12" dur="3.6s" begin="{i*0.6}s" repeatCount="indefinite"/>'
+              f'</rect>')
     s.line(56, my + 124, 1144, my + 124, LINE)
     return s
 
@@ -107,16 +147,17 @@ def about():
                             "and role-based backend APIs."]):
         s.text(56, 184 + i * 27, ln, 17, 400, MID)
     s.line(56, 316, 568, 316, LINE)
-    s.text(56, 346, "current program", 11.5, 500, LO, mono=True)
+    _beacon(s, 62, 342, CYA, r0=3, r1=10, dur="2.4s")
+    s.text(78, 346, "current program", 11.5, 500, LO, mono=True)
     s.text(56, 380, "PGCP-AI @ C-DAC Kharghar", 22, 650, HI, ls=-.4)
     s.text(56, 406, "Post Graduate Certificate Programme in Artificial", 14.5, 400, MID)
     s.text(56, 428, "Intelligence (Aug 2026 - Present) · B.E. Comp. Eng.", 14.5, 400, MID)
     s.line(620, 152, 620, 428, LINE)
     X = 668
     s.text(X, 170, "scope", 11.5, 500, LO, mono=True)
-    scope = [("AI / NLP", "MiniLM embeddings, ONNX, TF-IDF"),
-             ("Machine learning", "Classification, CV, GridSearchCV"),
-             ("Backend", "FastAPI, REST APIs, role-based auth")]
+    scope = [("Multimodal AI", "Gemini, Groq, Ollama, FFmpeg, Pillow"),
+             ("NLP & ML", "MiniLM, ONNX, scikit-learn, CV"),
+             ("Backend & Web", "FastAPI, Vercel, ES Modules, PDF")]
     for i, (k, v) in enumerate(scope):
         y = 184 + i * 50
         s.line(X, y, 1144, y, LINE)
@@ -124,11 +165,15 @@ def about():
         s.text(X + 190, y + 31, v, 14.5, 400, MID)
     s.line(X, 334, 1144, 334, LINE)
     s.text(X, 366, "currently building", 11.5, 500, LO, mono=True)
-    items = ["Sentence embeddings", "ML evaluation", "FastAPI platforms", "Automated testing"]
+    items = ["Multimodal AI apps", "Diagram generation", "Sentence embeddings", "Automated testing"]
     for i, it in enumerate(items):
         cx = X + (i % 2) * 240
         cy = 392 + (i // 2) * 30
-        s.rect(cx, cy - 8, 8, 8, "none", CYA if i % 2 else VIO, rx=2, sw=1.5)
+        col = CYA if i % 2 else VIO
+        s.rect(cx, cy - 8, 8, 8, "none", col, rx=2, sw=1.5, extra='class="glow"')
+        s.add(f'<rect x="{cx}" y="{cy-8}" width="8" height="8" rx="2" fill="{col}" opacity="0.3" class="pulse">'
+              f'<animate attributeName="opacity" values="0.15;0.75;0.15" dur="2.4s" begin="{i*0.4}s" repeatCount="indefinite"/>'
+              f'</rect>')
         s.text(cx + 20, cy, it, 15, 500, HI)
     return s
 
@@ -140,8 +185,10 @@ def experience():
             "Academic foundation in Computer Engineering layered with specialized AI training.")
     s.line(70, 196, 70, 408, LINE2, 1.5)
     s.rect(69, 196, 2, 212, "url(#sig)")
+    _packet(s, "M70 408V196", CYA, dur="3.6s", begin="0s", r=3.5)
     # entry 1
-    s.circle(70, 196, 9, INK0, CYA, 2); s.circle(70, 196, 3.5, CYA)
+    _beacon(s, 70, 196, CYA, r0=4, r1=15, dur="2.4s")
+    s.circle(70, 196, 9, "none", CYA, 2)
     s.text(110, 204, "C-DAC Kharghar", 25, 700, HI, ls=-.6)
     s.tag(110, 220, "Aug 2026 - Present", "amber", mono=True, size=11.5, h=24)
     s.text(110, 272, "Post Graduate Certificate Programme", 14.5, 400, MID)
@@ -168,6 +215,7 @@ def experience():
     cw_, gap = 92, 24.4
     s.line(X0, 384, 1144, 384, LINE2)
     s.text(X0, 408, "delivery path", 11.5, 500, LO, mono=True)
+    _packet(s, f"M{X0} 439H1144", VIO, dur="4.4s", begin="0.5s", r=3.5)
     for i, c in enumerate(chain):
         x = X0 + i * (cw_ + gap)
         last = i == len(chain) - 1
@@ -186,6 +234,7 @@ def experience():
 # ═════════════════════════════ 03 focus ═════════════════════════════════
 def _glyph(s, kind, x, y, col):
     k = dict(stroke=col, sw=1.6)
+    s.add(f'<g class="float">')
     if kind == "agent":
         s.circle(x + 20, y + 20, 7, "none", col, 1.6)
         for (dx, dy) in ((20, 2), (3, 34), (37, 34)):
@@ -202,8 +251,15 @@ def _glyph(s, kind, x, y, col):
         for i in range(3): s.line(x + 14, y + 20 + i * 6, x + 28, y + 20 + i * 6, LINE2, 1.6)
     else:
         for i, hh in enumerate((12, 22, 32)):
-            s.rect(x + 6 + i * 11, y + 38 - hh, 7, hh, "none", col, rx=1.5, sw=1.6)
+            bx, by = x + 6 + i * 11, y + 38 - hh
+            s.add(
+                f'<rect x="{bx}" y="{by}" width="7" height="{hh}" rx="1.5" fill="none" stroke="{col}" stroke-width="1.6">'
+                f'<animate attributeName="height" values="{hh};{max(8, hh-8)};{hh}" dur="{1.8+i*0.4}s" repeatCount="indefinite"/>'
+                f'<animate attributeName="y" values="{by};{by+(hh-max(8,hh-8))};{by}" dur="{1.8+i*0.4}s" repeatCount="indefinite"/>'
+                f'</rect>'
+            )
         s.line(x + 2, y + 39, x + 38, y + 39, LINE2)
+    s.add('</g>')
 
 
 def focus():
@@ -229,11 +285,14 @@ def focus():
     x1, x2, y = 120, 1080, 460
     s.line(x1, y, x2, y, LINE2, 1.5)
     s.rect(x1, y - 1, x2 - x1, 2, "url(#sig)")
+    loop_path = f"M{x1} {y}H{x2}C{x2} {y+58} {x1} {y+58} {x1} {y}"
+    _packet(s, loop_path, CYA, dur="6s", begin="0s", r=4)
+    _packet(s, loop_path, VIO, dur="6s", begin="3s", r=3.5)
     for i, st in enumerate(stages):
         x = x1 + i * (x2 - x1) / 4
         s.circle(x, y, 8, INK0, VIO if i < 2 else CYA, 2)
         s.text(x, y - 22, st, 14.5, 600, HI, anchor="middle")
-    s.path(f"M{x2} {y+12}C{x2} {y+58} {x1} {y+58} {x1} {y+14}", stroke=LINE2, sw=1.25, extra='stroke-dasharray="4 5"')
+    s.path(f"M{x2} {y+12}C{x2} {y+58} {x1} {y+58} {x1} {y+14}", stroke=LINE2, sw=1.25, extra='class="flow"')
     s.path(f"M{x1-4.5} {y+21}L{x1} {y+13}L{x1+4.5} {y+21}", stroke=LINE2, sw=1.25)
     s.text(600, y + 64, "feedback into the next iteration", 11.5, 400, LO, mono=True, anchor="middle")
     return s
@@ -257,6 +316,8 @@ def ai_engineering():
     for i, (lid, name, desc, tags, tone) in enumerate(layers):
         s.line(56, y, 1144, y, LINE2)
         s.text(56, y + 34, lid, 12, 500, LO, mono=True)
+        col = CYA if tone == "cya" else (VIO if tone == "vio" else MID)
+        s.circle(82, y + 30, 3, col, extra='class="glow"')
         s.text(96, y + 36, name, 20, 700, HI, ls=-.4)
         words, lines, cur = desc.split(), [], ""
         for w_ in words:
@@ -270,23 +331,23 @@ def ai_engineering():
     s.text(56, y + 40, "currently exploring", 11.5, 500, LO, mono=True)
     for i, t in enumerate(["Deep learning architectures", "LLM & RAG pipelines", "Production ML APIs"]):
         x = 296 + i * 280
-        s.circle(x, y + 36, 4, CYA)
+        _beacon(s, x, y + 36, CYA, r0=3.5, r1=10, dur=f"{2.2+i*0.3}s")
         s.text(x + 14, y + 41, t, 14.5, 500, HI)
     return s
 
 
 # ═════════════════════════════ 05 tech stack ════════════════════════════
 STACK = [
-    ("L5", "AI, ML and data science", "Models, embeddings and data libraries for applied machine learning.",
-     ["Python", "scikit-learn", "pandas", "NumPy", "Matplotlib", "MiniLM", "ONNX Runtime"],
-     ["TF-IDF", "Cosine similarity", "GridSearchCV", "5-fold CV"], "vio"),
-    ("L4", "Backend and web", "APIs, role-based workflows and frontend interfaces.",
-     ["FastAPI", "HTML", "CSS", "JavaScript"],
-     ["REST APIs", "Role-based access", "Autosave"], "core"),
+    ("L5", "AI, ML and multimodal", "LLMs, vision/audio pipelines, embeddings and data libraries.",
+     ["Python", "Gemini API", "Groq", "Ollama", "MiniLM", "ONNX Runtime", "scikit-learn"],
+     ["Pillow", "yt-dlp", "FFmpeg", "pandas", "NumPy", "Matplotlib"], "vio"),
+    ("L4", "Backend and web", "APIs, serverless deployments and interactive frontend interfaces.",
+     ["FastAPI", "Vercel", "JavaScript (ES6)", "HTML5 / CSS3"],
+     ["REST APIs", "A4 Canvas PDF", "Role-based access"], "core"),
     ("L3", "Languages", "Core programming languages used across ML and software.",
      ["Python", "Java", "JavaScript"], [], "core"),
     ("L2", "Developer tooling", "Version control, interactive notebooks and automated verification.",
-     ["Git", "GitHub", "Jupyter Notebook", "Automated testing"], [], "core"),
+     ["Git", "GitHub", "Jupyter Notebook", "46+ Automated Tests"], [], "core"),
     ("L1", "Core CS and education", "Engineering foundations from B.E. Computer Engineering & C-DAC PGCP-AI.",
      ["DSA", "OOP", "DBMS", "Machine Learning", "Artificial Intelligence"], [], "core"),
 ]
@@ -297,9 +358,11 @@ def _stack(h):
     s.frame("tech stack", 5, TOTAL, "Tools for building intelligent systems.",
             "A five-layer stack, from CS fundamentals up to ML and APIs.")
     y = 156
-    for lid, name, desc, core, sup, tone in STACK:
+    for i, (lid, name, desc, core, sup, tone) in enumerate(STACK):
         s.line(56, y, 1144, y, LINE2)
         s.text(56, y + 36, lid, 12, 500, LO, mono=True)
+        col = VIO if tone == "vio" else CYA
+        s.circle(82, y + 32, 3, col, extra='class="glow"')
         s.text(96, y + 38, name, 18, 700, HI, ls=-.3)
         words, lines, cur = desc.split(), [], ""
         for w_ in words:
@@ -322,8 +385,9 @@ def tech_stack():
 
 
 # ═════════════════════════════ 06 projects ══════════════════════════════
-def _pipeline(s, x, y, steps, col):
+def _pipeline(s, x, y, steps, col, delay="0s"):
     cx = x
+    start_x = x
     for i, st in enumerate(steps):
         w = round(tw(st, 12.5, 600) + 22)
         s.rect(cx + .5, y + .5, w - 1, 27, INK2, LINE2, rx=5)
@@ -331,32 +395,34 @@ def _pipeline(s, x, y, steps, col):
         cx += w
         if i < len(steps) - 1:
             s.arrow(cx + 4, y + 14, cx + 26, col); cx += 30
+    _packet(s, f"M{start_x} {y+14}H{cx}", col, dur="3.8s", begin=delay, r=3)
 
 
 def projects():
-    s = Svg(1200, 910, "Featured projects", "Two flagship ML projects and key technical milestones.")
+    s = Svg(1200, 910, "Featured projects", "Two flagship AI systems and additional ML & academic highlights.")
     s.frame("projects", 6, TOTAL, "Systems I've built.",
-            "Applied NLP, machine learning pipelines and tested backend platforms.")
+            "Multimodal AI, NLP, machine learning pipelines and tested backend platforms.")
     s.text(56, 166, "ai and ml: flagship", 11.5, 500, LO, mono=True)
-    feat = [("Answer Evaluation (SAE)", "Semantic grading & timed assignment platform.",
+    feat = [("LectureLens", "Multimodal AI video-to-notes & diagram generator.",
+             ["Dual-modality vision/audio pipeline with Gemini, Groq,", "Ollama failover, FFmpeg keyframes, Pillow & A4 PDFs."],
+             ["FFmpeg", "Gemini / Groq", "Pillow", "A4 PDF"], CYA),
+            ("Answer Evaluation (SAE)", "Semantic grading & timed assignment platform.",
              ["MiniLM embeddings via ONNX Runtime with FastAPI", "autosave, role-based access, and 11 automated tests."],
-             ["MiniLM", "ONNX", "Cosine Sim", "FastAPI"], VIO),
-            ("Breast Tumor Classifier", "Clinical benign vs. malignant tumor classifier.",
-             ["569 Wisconsin samples; 5-fold CV & GridSearchCV", "achieving 90.4% accuracy and 81.0% recall."],
-             ["569 Samples", "5-Fold CV", "GridSearch", "90.4% Acc"], CYA)]
+             ["MiniLM", "ONNX", "Cosine Sim", "FastAPI"], VIO)]
     for i, (t, d1, d2, steps, col) in enumerate(feat):
         x, y, w, h = 56 + i * 558, 182, 530, 232
         s.rect(x + .5, y + .5, w - 1, h - 1, INK1, LINE, rx=10)
-        s.rect(x, y + 10, 3, 56, col)
+        s.rect(x, y + 10, 3, 56, col, extra='class="glow"')
+        _beacon(s, x + w - 28, y + 32, col, r0=3.5, r1=10, dur="2.6s")
         s.text(x + 28, y + 50, t, 24, 700, HI, ls=-.6)
         s.text(x + 28, y + 80, d1, 15, 500, HI)
         s.text(x + 28, y + 106, d2[0], 13.5, 400, MID); s.text(x + 28, y + 126, d2[1], 13.5, 400, MID)
         s.line(x + 28, y + 150, x + w - 28, y + 150, LINE)
         s.text(x + 28, y + 174, "pipeline", 11.5, 500, LO, mono=True)
-        _pipeline(s, x + 28, y + 186, steps, col)
-    ledger = [("engineering highlights", [
-        ("TF-IDF Baseline", "Implemented baseline scoring alongside 11 automated tests.", ["Python", "Testing"]),
-        ("Model Selection", "Compared logistic regression vs. decision tree on 114 test cases.", ["scikit-learn", "pandas"])]),
+        _pipeline(s, x + 28, y + 186, steps, col, delay=f"{i*1.2}s")
+    ledger = [("ai and ml: also built", [
+        ("Breast Tumor Classifier", "569 Wisconsin samples; 5-fold CV & GridSearchCV (90.4% acc).", ["scikit-learn", "pandas"]),
+        ("LectureLens Engine", "1200x675 Pillow diagrams, multi-LLM failover & 46 tests.", ["Python", "Vercel"])]),
         ("academic background", [
         ("C-DAC Kharghar", "PGCP-AI · Post Graduate Certificate Programme in AI.", ["Aug 2026–Now"]),
         ("SPPU Pune", "B.E. in Computer Engineering · CGPA 7.57 / 10.00.", ["2021–2025"])])]
@@ -367,8 +433,8 @@ def projects():
         for (n, d, tg) in rows:
             s.line(56, y, 1144, y, LINE)
             s.text(56, y + 38, n, 18, 700, HI, ls=-.3)
-            s.text(310, y + 38, d, 14, 400, MID)
-            s.tag_row(950, y + 20, tg, "sup", gap=6, h=26, size=12)
+            s.text(320, y + 38, d, 14, 400, MID)
+            s.tag_row(945, y + 20, tg, "sup", gap=6, h=26, size=12)
             y += 62
         s.line(56, y, 1144, y, LINE)
         y += 34
@@ -379,7 +445,9 @@ def projects():
 # ═════════════════════════════ 07 achievements ══════════════════════════
 def _tile(s, x, y, label, col):
     s.rect(x + .5, y + .5, 43, 43, INK2, LINE2, rx=9)
+    s.add('<g class="glow">')
     s.text(x + 22, y + 28, label, 14 if len(label) < 3 else 12, 700, col, anchor="middle")
+    s.add('</g>')
 
 
 def achievements():
@@ -394,7 +462,7 @@ def achievements():
     for i, (yr, n, tag_txt) in enumerate(edu):
         x, y, w, h = 56 + i * 372, 182, 344, 112
         s.rect(x + .5, y + .5, w - 1, h - 1, INK1, LINE, rx=10)
-        s.rect(x + 20, y, w - 40, 2, AMB)
+        s.rect(x + 20, y, w - 40, 2, AMB, extra='class="glow"')
         s.text(x + 24, y + 38, yr, 13, 500, AMB, mono=True)
         s.text(x + 24, y + 66, n, 21, 700, HI, ls=-.4)
         s.tag(x + 24, y + 78, tag_txt, "amber", size=12, h=24)
@@ -423,6 +491,7 @@ def connect():
     for i, (n, v, ic) in enumerate(chans):
         x = 56 + i * 278
         s.line(x, 164, x + 252, 164, LINE2)
+        s.add(f'<g class="float">')
         ix, iy = x, 184
         if ic == "globe":
             s.circle(ix + 12, iy + 12, 11, "none", CYA, 1.5)
@@ -436,9 +505,11 @@ def connect():
         else:
             s.circle(ix + 12, iy + 10, 6, "none", CYA, 1.5)
             s.path(f"M{ix+12} {iy+23}L{ix+6} {iy+13}M{ix+12} {iy+23}L{ix+18} {iy+13}", stroke=CYA, sw=1.5)
+        s.add('</g>')
         s.text(x, 244, n, 17, 700, HI, ls=-.3)
         s.text(x, 266, v, 12, 400, MID, mono=True)
-    s.text(56, 340, "Explore the data. Validate the model. Test the system.", 21, 650, HI, ls=-.4)
+    _beacon(s, 62, 334, CYA, r0=4, r1=12, dur="2.2s")
+    s.text(80, 340, "Explore the data. Validate the model. Test the system.", 21, 650, HI, ls=-.4)
     return s
 
 

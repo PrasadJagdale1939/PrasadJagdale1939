@@ -57,7 +57,7 @@
 
 <img src="./assets/projects.svg"
      width="100%"
-     alt="Featured projects: Automatic Subjective Answer Evaluation System (SAE) and Breast Tumor Classification Using Machine Learning." />
+     alt="Featured projects: LectureLens, Automatic Subjective Answer Evaluation System (SAE), and Breast Tumor Classification Using Machine Learning." />
 
 </div>
 
@@ -102,11 +102,12 @@
 
 **Prasad Jagdale** is an AI & ML engineer based in Navi Mumbai, Maharashtra, India (GitHub: [PrasadJagdale1939](https://github.com/PrasadJagdale1939)). He is currently pursuing the Post Graduate Certificate Programme in Artificial Intelligence (PGCP-AI) at C-DAC Kharghar after completing his B.E. in Computer Engineering at Savitribai Phule Pune University (CGPA 7.57/10.00).
 
-**Core skills:** Python, Java, JavaScript · scikit-learn, pandas, NumPy, Matplotlib, MiniLM, ONNX Runtime, TF-IDF · FastAPI, HTML, CSS · Git, GitHub, Jupyter Notebook, Automated Testing.
+**Core skills:** Python, Java, JavaScript (ES Modules) · Gemini API, Groq, Ollama, MiniLM, ONNX Runtime, scikit-learn, pandas, NumPy, Matplotlib, Pillow · FastAPI, Vercel, HTML5/CSS3, yt-dlp, FFmpeg · Git, GitHub, Jupyter Notebook, Automated Testing.
 
 **Selected projects:**
-- **Automatic Subjective Answer Evaluation System (SAE):** Generated MiniLM sentence embeddings with ONNX Runtime and cosine similarity to suggest marks, built a FastAPI platform with timed assignments, autosave, and role-based access, and wrote a TF-IDF baseline with 11 automated tests.
-- **Breast Tumor Classification Using Machine Learning:** Analyzed 569 samples from the Wisconsin Diagnostic Breast Cancer dataset, compared logistic regression and decision trees with 5-fold CV and GridSearchCV, achieving 90.4% accuracy and 81.0% recall on 114 held-out samples.
+- **LectureLens:** Multimodal AI video-to-notes & diagram generator (YouTube, video, live voice → A4 study PDFs); dual-modality vision/audio pipeline, 1200×675 Pillow diagrams, multi-provider LLM failover (Gemini, Groq, OpenRouter, Ollama), parallel FFmpeg keyframes, Vercel serverless, 46 automated tests.
+- **Automatic Subjective Answer Evaluation System (SAE):** MiniLM sentence embeddings with ONNX Runtime & cosine similarity, FastAPI timed-assignment platform with autosave & role-based access, TF-IDF baseline, and 11 automated tests.
+- **Breast Tumor Classification Using Machine Learning:** Wisconsin Diagnostic dataset (569 samples), 5-fold CV & GridSearchCV logistic regression achieving 90.4% accuracy and 81.0% recall on 114 held-out samples.
 
 **Education & certifications:** Post Graduate Certificate Programme in Artificial Intelligence (PGCP-AI) at C-DAC Kharghar (Aug 2026 – Present) · B.E. in Computer Engineering at Savitribai Phule Pune University (Sep 2021 – Jun 2025) · Python for Data Science (SWAYAM-NPTEL).
 

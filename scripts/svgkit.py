@@ -122,12 +122,12 @@ class Svg:
         self.text(56, 92, headline, 36, 700, HI, ls=-1)
         self.text(56, 124, sub, 16, 400, MID)
         # title block
-        bw = [196, 120, 104]
+        bw = [232, 120, 104]
         bx = w - 56 - sum(bw)
         by = h - 62
         self.rect(bx + .5, by + .5, sum(bw) - 1, 28 - 1, "none", LINE2, rx=4)
         x = bx
-        for i, (cw, t) in enumerate(zip(bw, [f"anish seth / {section}",
+        for i, (cw, t) in enumerate(zip(bw, [f"prasad jagdale / {section}",
                                              f"sheet {no:02d} of {total:02d}",
                                              f"rev {REV}"])):
             if i: self.line(x, by + 1, x, by + 27, LINE2)
@@ -136,8 +136,20 @@ class Svg:
 
     # output ----------------------------------------------------------------
     def render(self):
-        style = (f".sans{{font-family:{SANS}}}.mono{{font-family:{MONO};}}"
-                 "@media (prefers-reduced-motion:reduce){.pulse{display:none}}")
+        style = (
+            f".sans{{font-family:{SANS}}}.mono{{font-family:{MONO};}}"
+            "@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}"
+            "@keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}"
+            "@keyframes flow{to{stroke-dashoffset:-36}}"
+            "@keyframes float{0%,100%{transform:translateY(0px)}50%{transform:translateY(-3px)}}"
+            ".blink{animation:blink 1.1s steps(1) infinite}"
+            ".glow{animation:glow 2.8s ease-in-out infinite}"
+            ".flow{stroke-dasharray:6 6;animation:flow 1.8s linear infinite}"
+            ".float{animation:float 3.6s ease-in-out infinite}"
+            "@media (prefers-reduced-motion:reduce){"
+            ".pulse{display:none}"
+            ".blink,.glow,.flow,.float{animation:none}}"
+        )
         defs = "".join(self.defs)
         return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.w}" height="{self.h}" '
                 f'viewBox="0 0 {self.w} {self.h}" role="img" aria-labelledby="t d">\n'

@@ -1,92 +1,98 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="910" viewBox="0 0 1200 910" role="img" aria-labelledby="t d">
 <title id="t">Featured projects</title>
-<desc id="d">Two flagship ML projects and key technical milestones.</desc>
-<defs><style>.sans{font-family:Inter,'SF Pro Text','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono','JetBrains Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace;}@media (prefers-reduced-motion:reduce){.pulse{display:none}}</style><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B80FF"/><stop offset="1" stop-color="#2DD4F0"/></linearGradient></defs>
+<desc id="d">Two flagship AI systems and additional ML &amp; academic highlights.</desc>
+<defs><style>.sans{font-family:Inter,'SF Pro Text','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}.mono{font-family:ui-monospace,'SF Mono','JetBrains Mono','Cascadia Code',Menlo,Consolas,'DejaVu Sans Mono',monospace;}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@keyframes glow{0%,100%{opacity:.45}50%{opacity:1}}@keyframes flow{to{stroke-dashoffset:-36}}@keyframes float{0%,100%{transform:translateY(0px)}50%{transform:translateY(-3px)}}.blink{animation:blink 1.1s steps(1) infinite}.glow{animation:glow 2.8s ease-in-out infinite}.flow{stroke-dasharray:6 6;animation:flow 1.8s linear infinite}.float{animation:float 3.6s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.pulse{display:none}.blink,.glow,.flow,.float{animation:none}}</style><linearGradient id="sig" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8B80FF"/><stop offset="1" stop-color="#2DD4F0"/></linearGradient></defs>
 <rect x="0.5" y="0.5" width="1199" height="909" rx="16" fill="#0A0D14" stroke="#222A3C" stroke-width="1" />
 <path d="M22 31V22H31" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M1178 31V22H1169" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M22 879V888H31" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M1178 879V888H1169" fill="none" stroke="#323C55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
 <text x="56" y="92" class="sans" font-size="36" font-weight="700" fill="#EEF1F8" letter-spacing="-1" >Systems I've built.</text>
-<text x="56" y="124" class="sans" font-size="16" font-weight="400" fill="#A4ADC3" >Applied NLP, machine learning pipelines and tested backend platforms.</text>
-<rect x="724.5" y="848.5" width="419" height="27" rx="4" fill="none" stroke="#323C55" stroke-width="1" />
-<text x="822.0" y="866" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >anish seth / projects</text>
+<text x="56" y="124" class="sans" font-size="16" font-weight="400" fill="#A4ADC3" >Multimodal AI, NLP, machine learning pipelines and tested backend platforms.</text>
+<rect x="688.5" y="848.5" width="455" height="27" rx="4" fill="none" stroke="#323C55" stroke-width="1" />
+<text x="804.0" y="866" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >prasad jagdale / projects</text>
 <line x1="920" y1="849" x2="920" y2="875" stroke="#323C55" stroke-width="1" />
 <text x="980.0" y="866" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >sheet 06 of 08</text>
 <line x1="1040" y1="849" x2="1040" y2="875" stroke="#323C55" stroke-width="1" />
 <text x="1092.0" y="866" class="mono" font-size="10.5" font-weight="400" fill="#7A85A0" text-anchor="middle" >rev 2026.10</text>
 <text x="56" y="166" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >ai and ml: flagship</text>
 <rect x="56.5" y="182.5" width="529" height="231" rx="10" fill="#0F131D" stroke="#222A3C" stroke-width="1" />
-<rect x="56" y="192" width="3" height="56" rx="0" fill="#8B80FF" />
-<text x="84" y="232" class="sans" font-size="24" font-weight="700" fill="#EEF1F8" letter-spacing="-0.6" >Answer Evaluation (SAE)</text>
-<text x="84" y="262" class="sans" font-size="15" font-weight="500" fill="#EEF1F8" >Semantic grading &amp; timed assignment platform.</text>
-<text x="84" y="288" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >MiniLM embeddings via ONNX Runtime with FastAPI</text>
-<text x="84" y="308" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >autosave, role-based access, and 11 automated tests.</text>
+<rect x="56" y="192" width="3" height="56" rx="0" fill="#2DD4F0" class="glow"/>
+<circle cx="558" cy="214" r="3.5" fill="#2DD4F0" />
+<circle cx="558" cy="214" r="3.5" fill="none" stroke="#2DD4F0" stroke-width="1.5" class="pulse"><animate attributeName="r" values="3.5;10" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;0" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="84" y="232" class="sans" font-size="24" font-weight="700" fill="#EEF1F8" letter-spacing="-0.6" >LectureLens</text>
+<text x="84" y="262" class="sans" font-size="15" font-weight="500" fill="#EEF1F8" >Multimodal AI video-to-notes &amp; diagram generator.</text>
+<text x="84" y="288" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >Dual-modality vision/audio pipeline with Gemini, Groq,</text>
+<text x="84" y="308" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >Ollama failover, FFmpeg keyframes, Pillow &amp; A4 PDFs.</text>
 <line x1="84" y1="332" x2="558" y2="332" stroke="#222A3C" stroke-width="1" />
 <text x="84" y="356" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >pipeline</text>
-<rect x="84.5" y="368.5" width="62" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="115.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >MiniLM</text>
-<line x1="151" y1="382" x2="167" y2="382" stroke="#8B80FF" stroke-width="1.25" />
-<path d="M166 378L173 382L166 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="177.5" y="368.5" width="49" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="202.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >ONNX</text>
-<line x1="231" y1="382" x2="247" y2="382" stroke="#8B80FF" stroke-width="1.25" />
-<path d="M246 378L253 382L246 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="257.5" y="368.5" width="90" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="302.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Cosine Sim</text>
-<line x1="352" y1="382" x2="368" y2="382" stroke="#8B80FF" stroke-width="1.25" />
-<path d="M367 378L374 382L367 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="378.5" y="368.5" width="69" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="413.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >FastAPI</text>
+<rect x="84.5" y="368.5" width="73" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="121.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >FFmpeg</text>
+<line x1="162" y1="382" x2="178" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
+<path d="M177 378L184 382L177 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="188.5" y="368.5" width="109" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="243.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Gemini / Groq</text>
+<line x1="302" y1="382" x2="318" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
+<path d="M317 378L324 382L317 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="328.5" y="368.5" width="59" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="358.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Pillow</text>
+<line x1="392" y1="382" x2="408" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
+<path d="M407 378L414 382L407 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="418.5" y="368.5" width="68" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="452.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >A4 PDF</text>
+<g class="pulse"><circle r="6" fill="#2DD4F0" opacity="0.22"><animateMotion dur="3.8s" begin="0.0s" repeatCount="indefinite" path="M84 382H487"/><animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></circle><circle r="3" fill="#2DD4F0"><animateMotion dur="3.8s" begin="0.0s" repeatCount="indefinite" path="M84 382H487"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="0.0s" repeatCount="indefinite"/></circle></g>
 <rect x="614.5" y="182.5" width="529" height="231" rx="10" fill="#0F131D" stroke="#222A3C" stroke-width="1" />
-<rect x="614" y="192" width="3" height="56" rx="0" fill="#2DD4F0" />
-<text x="642" y="232" class="sans" font-size="24" font-weight="700" fill="#EEF1F8" letter-spacing="-0.6" >Breast Tumor Classifier</text>
-<text x="642" y="262" class="sans" font-size="15" font-weight="500" fill="#EEF1F8" >Clinical benign vs. malignant tumor classifier.</text>
-<text x="642" y="288" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >569 Wisconsin samples; 5-fold CV &amp; GridSearchCV</text>
-<text x="642" y="308" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >achieving 90.4% accuracy and 81.0% recall.</text>
+<rect x="614" y="192" width="3" height="56" rx="0" fill="#8B80FF" class="glow"/>
+<circle cx="1116" cy="214" r="3.5" fill="#8B80FF" />
+<circle cx="1116" cy="214" r="3.5" fill="none" stroke="#8B80FF" stroke-width="1.5" class="pulse"><animate attributeName="r" values="3.5;10" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.75;0" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="642" y="232" class="sans" font-size="24" font-weight="700" fill="#EEF1F8" letter-spacing="-0.6" >Answer Evaluation (SAE)</text>
+<text x="642" y="262" class="sans" font-size="15" font-weight="500" fill="#EEF1F8" >Semantic grading &amp; timed assignment platform.</text>
+<text x="642" y="288" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >MiniLM embeddings via ONNX Runtime with FastAPI</text>
+<text x="642" y="308" class="sans" font-size="13.5" font-weight="400" fill="#A4ADC3" >autosave, role-based access, and 11 automated tests.</text>
 <line x1="642" y1="332" x2="1116" y2="332" stroke="#222A3C" stroke-width="1" />
 <text x="642" y="356" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >pipeline</text>
-<rect x="642.5" y="368.5" width="97" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="691.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >569 Samples</text>
-<line x1="744" y1="382" x2="760" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
-<path d="M759 378L766 382L759 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="770.5" y="368.5" width="83" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="812.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >5-Fold CV</text>
-<line x1="858" y1="382" x2="874" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
-<path d="M873 378L880 382L873 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="884.5" y="368.5" width="90" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="929.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >GridSearch</text>
-<line x1="979" y1="382" x2="995" y2="382" stroke="#2DD4F0" stroke-width="1.25" />
-<path d="M994 378L1001 382L994 386" fill="none" stroke="#2DD4F0" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-<rect x="1005.5" y="368.5" width="83" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
-<text x="1047.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >90.4% Acc</text>
-<text x="56" y="452" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >engineering highlights</text>
+<rect x="642.5" y="368.5" width="67" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="676.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >MiniLM</text>
+<line x1="714" y1="382" x2="730" y2="382" stroke="#8B80FF" stroke-width="1.25" />
+<path d="M729 378L736 382L729 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="740.5" y="368.5" width="59" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="770.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >ONNX</text>
+<line x1="804" y1="382" x2="820" y2="382" stroke="#8B80FF" stroke-width="1.25" />
+<path d="M819 378L826 382L819 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="830.5" y="368.5" width="93" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="877.0" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >Cosine Sim</text>
+<line x1="928" y1="382" x2="944" y2="382" stroke="#8B80FF" stroke-width="1.25" />
+<path d="M943 378L950 382L943 386" fill="none" stroke="#8B80FF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="954.5" y="368.5" width="70" height="27" rx="5" fill="#151A27" stroke="#323C55" stroke-width="1" />
+<text x="989.5" y="387" class="sans" font-size="12.5" font-weight="600" fill="#EEF1F8" text-anchor="middle" >FastAPI</text>
+<g class="pulse"><circle r="6" fill="#8B80FF" opacity="0.22"><animateMotion dur="3.8s" begin="1.2s" repeatCount="indefinite" path="M642 382H1025"/><animate attributeName="opacity" values="0;0.28;0.28;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="1.2s" repeatCount="indefinite"/></circle><circle r="3" fill="#8B80FF"><animateMotion dur="3.8s" begin="1.2s" repeatCount="indefinite" path="M642 382H1025"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.08;.92;1" dur="3.8s" begin="1.2s" repeatCount="indefinite"/></circle></g>
+<text x="56" y="452" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >ai and ml: also built</text>
 <line x1="56" y1="466" x2="1144" y2="466" stroke="#222A3C" stroke-width="1" />
-<text x="56" y="504" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >TF-IDF Baseline</text>
-<text x="310" y="504" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >Implemented baseline scoring alongside 11 automated tests.</text>
-<rect x="950.5" y="486.5" width="61" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="981.0" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Python</text>
-<rect x="1018.5" y="486.5" width="67" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="1052.0" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Testing</text>
+<text x="56" y="504" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >Breast Tumor Classifier</text>
+<text x="320" y="504" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >569 Wisconsin samples; 5-fold CV &amp; GridSearchCV (90.4% acc).</text>
+<rect x="945.5" y="486.5" width="82" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="986.5" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >scikit-learn</text>
+<rect x="1034.5" y="486.5" width="63" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="1066.0" y="503.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >pandas</text>
 <line x1="56" y1="528" x2="1144" y2="528" stroke="#222A3C" stroke-width="1" />
-<text x="56" y="566" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >Model Selection</text>
-<text x="310" y="566" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >Compared logistic regression vs. decision tree on 114 test cases.</text>
-<rect x="950.5" y="548.5" width="100" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="1000.5" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >scikit-learn</text>
-<rect x="1057.5" y="548.5" width="61" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="1088.0" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >pandas</text>
+<text x="56" y="566" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >LectureLens Engine</text>
+<text x="320" y="566" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >1200x675 Pillow diagrams, multi-LLM failover &amp; 46 tests.</text>
+<rect x="945.5" y="548.5" width="61" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="976.0" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Python</text>
+<rect x="1013.5" y="548.5" width="56" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="1041.5" y="565.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Vercel</text>
 <line x1="56" y1="590" x2="1144" y2="590" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="624" class="mono" font-size="11.5" font-weight="500" fill="#7A85A0" >academic background</text>
 <line x1="56" y1="638" x2="1144" y2="638" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="676" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >C-DAC Kharghar</text>
-<text x="310" y="676" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >PGCP-AI · Post Graduate Certificate Programme in AI.</text>
-<rect x="950.5" y="658.5" width="100" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="1000.5" y="675.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Aug 2026–Now</text>
+<text x="320" y="676" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >PGCP-AI · Post Graduate Certificate Programme in AI.</text>
+<rect x="945.5" y="658.5" width="108" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="999.5" y="675.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >Aug 2026–Now</text>
 <line x1="56" y1="700" x2="1144" y2="700" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="738" class="sans" font-size="18" font-weight="700" fill="#EEF1F8" letter-spacing="-0.3" >SPPU Pune</text>
-<text x="310" y="738" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >B.E. in Computer Engineering · CGPA 7.57 / 10.00.</text>
-<rect x="950.5" y="720.5" width="80" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
-<text x="990.5" y="737.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >2021–2025</text>
+<text x="320" y="738" class="sans" font-size="14" font-weight="400" fill="#A4ADC3" >B.E. in Computer Engineering · CGPA 7.57 / 10.00.</text>
+<rect x="945.5" y="720.5" width="85" height="25" rx="5" fill="none" stroke="#222A3C" stroke-width="1" />
+<text x="988.0" y="737.2" class="sans" font-size="12" font-weight="500" fill="#A4ADC3" text-anchor="middle" >2021–2025</text>
 <line x1="56" y1="762" x2="1144" y2="762" stroke="#222A3C" stroke-width="1" />
 <text x="56" y="802" class="mono" font-size="13" font-weight="400" fill="#7A85A0" >More repositories and code at github.com/PrasadJagdale1939</text>
 </svg>
